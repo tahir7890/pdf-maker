@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro PDF Toolkit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Pro PDF Toolkit</h2>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <div class="tab active" data-tab="merge">Merge PDFs</div>
+    <div class="tab" data-tab="split">Split PDFs</div>
+  </div>
+
+  <!-- Merge PDFs Tab -->
+  <div class="tab-content active" id="merge">
+    <div class="drop-zone" id="mergeDrop">Drag & Drop PDFs or Click</div>
+    <input type="file" id="mergeInput" accept="application/pdf" multiple style="display:none;">
+    <div class="preview" id="mergePreview"></div>
+    <button id="mergeBtn">Merge PDFs</button>
+    <a id="mergeDownload" style="display:none;">Download Merged PDF</a>
+  </div>
+
+  <!-- Split PDFs Tab -->
+  <div class="tab-content" id="split">
+    <div class="drop-zone" id="splitDrop">Drag & Drop PDFs</div>
+    <input type="file" id="splitInput" accept="application/pdf" multiple style="display:none;">
+    <div id="splitControls"></div>
+    <button id="splitBtn">Split PDFs</button>
+    <a id="splitDownload" style="display:none;">Download Split PDFs (ZIP)</a>
+  </div>
+</div>
+
+<!-- Libraries -->
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/pdfjs-dist/build/pdf.min.js"></script>
+<script src="https://unpkg.com/jszip/dist/jszip.min.js"></script>
+
+</body>
+</html>

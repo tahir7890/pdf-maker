@@ -1,0 +1,16 @@
+body { font-family:'Segoe UI', sans-serif; background:#f0f4ff; margin:0; padding:20px; display:flex; justify-content:center;}
+.container {background:#fff; border-radius:12px; padding:25px; box-shadow:0 8px 25px rgba(0,0,0,0.15); max-width:700px; width:100%;}
+h2 {text-align:center; color:#4f46e5; margin-bottom:20px;}
+.tabs {display:flex; margin-bottom:15px; cursor:pointer; border-bottom:2px solid #cbd5e1;}
+.tab {flex:1; text-align:center; padding:10px; border-radius:6px 6px 0 0; background:#f0f4ff; margin-right:5px; font-weight:bold;}
+.tab.active {background:#4f46e5;color:#fff;}
+.tab-content {display:none;}
+.tab-content.active {display:block;}
+.drop-zone {border:2px dashed #4f46e5; padding:25px; border-radius:10px; text-align:center; cursor:pointer; margin-bottom:10px; transition:0.2s;}
+.drop-zone.dragover {background:#c7d2fe;}
+input, button {width:100%; margin:6px 0; padding:10px; font-size:14px; border-radius:6px; border:1px solid #cbd5e1;}
+a {display:block; margin-top:10px; text-decoration:none; color:#fff; background:#22c55e; padding:10px; border-radius:6px; text-align:center;}
+a:hover {background:#16a34a;}
+.preview {margin-top:10px; display:flex; flex-wrap:wrap; gap:10px; cursor:pointer;}
+.preview img {width:80px; height:auto; border:1px solid #cbd5e1; border-radius:6px;}
+label {font-size:13px;color:#334155;}
